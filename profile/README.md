@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./my-logo.png" width="120" height="120" alt="MY logo">
+  <img src="./mynd-logo.png" width="120" height="120" alt="MYND logo">
 </p>
 
-<h1 align="center">MY Intelligence</h1>
+<h1 align="center">MYND</h1>
 
 <p align="center"><strong>Multiply Your Intelligence.</strong></p>
 
