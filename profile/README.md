@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="./mynd-logo.png" width="120" height="120" alt="MYND logo">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mynd-corp/.github/main/profile/MYND-reverse.png">
+    <img src="https://raw.githubusercontent.com/mynd-corp/.github/main/profile/MYND-primary.png" width="316" alt="MYND">
+  </picture>
 </p>
-
-<h1 align="center">MYND</h1>
 
 <p align="center"><strong>Multiply Your Intelligence.</strong></p>
 
