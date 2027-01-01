@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><strong>Multiply Your Intelligence.</strong></p>
+<p align="center"><strong>Make Your Next Decade.</strong></p>
 
 <p align="center">
   Mike × Yongjip<br>
